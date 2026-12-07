@@ -132,7 +132,8 @@
       "rocketride-org/rocketride-server",
       "stablyai/orca",
       "qier222/YesPlayMusic",
-      "Atoll92/agent-standup"
+      "Atoll92/agent-standup",
+      "koala73/worldmonitor"
     ],
     "notes": {
       "anthropics/claude-code": "Anthropic 官方出品的 AI 编程 CLI 工具，在终端直接用自然语言写代码、改 bug、读项目，是目前最强的 AI Coding 工具之一。",
@@ -266,7 +267,8 @@
       "rocketride-org/rocketride-server": "RocketRide 是一个开源的 AI 元框架，其核心价值在于能够构建、测试和发布可靠的代理程序，适用于生产环境的横向扩展。",
       "stablyai/orca": "Orca 是一个可用于运行个人订阅机器人（如 Claude Code、Grok、Agy、Codex）的工具，提供桌面、移动和远程运行环境。",
       "qier222/YesPlayMusic": "YesPlayMusic 是一款桌面音乐播放器，支持本地文件、媒体服务器和插件，适用于 macOS、Windows 和 Linux，提供更美观的音乐体验。",
-      "Atoll92/agent-standup": "agent-standup 是一个实时团队会议工具，通过动态展示成员状态，让你快速了解谁在工作，谁等待谁，谁需要你的帮助，适合 Claude Code 和 AI 编程用户。"
+      "Atoll92/agent-standup": "agent-standup 是一个实时团队会议工具，通过动态展示成员状态，让你快速了解谁在工作，谁等待谁，谁需要你的帮助，适合 Claude Code 和 AI 编程用户。",
+      "koala73/worldmonitor": "koala73/worldmonitor 是一个开源实时全球智慧板块，提供 REST API 和 MCP 服务器，实时监控地缘政治、冲突、运输瓶颈、市场和国家风险，为决策提供准确的参考"
     }
   },
   "ecommerce": {
@@ -317,7 +319,8 @@
       "andredelgado/continente-mcp",
       "CosmoBlk/email-marketing-bible",
       "superjack2050/1688-cli",
-      "zpoint/vibe-seller"
+      "zpoint/vibe-seller",
+      "omnimux-ai/omnimux-client"
     ],
     "notes": {
       "beikeshop/beikeshop": "beikeshop 是一款免费开源的 Laravel 电商平台，支持多语种和货币，集成 AI 代理，提供可定制的视觉设计和丰富的插件市场。",
@@ -366,7 +369,8 @@
       "andredelgado/continente-mcp": "Continente-MCP 是一款为 Continente.pt 提供官方服务的 unofficial MCP 服务器，允许 Claude 和其他 AI 助手执行购物任务。",
       "CosmoBlk/email-marketing-bible": "CosmoBlk/email-marketing-bible 是一款 AI agent 电子邮件营销技能，帮助用户计划、撰写、审计和发送电子邮件，确保安全性。",
       "superjack2050/1688-cli": "1688 CLI 是一个命令行工具，帮助淘客和亚马逊卖家自动化和优化1688的采购流程。",
-      "zpoint/vibe-seller": "Vibe-Seller 是一个 AI 自动化框架，帮助跨境卖家提高效率和收益。"
+      "zpoint/vibe-seller": "Vibe-Seller 是一个 AI 自动化框架，帮助跨境卖家提高效率和收益。",
+      "omnimux-ai/omnimux-client": "omnimux-client 是一款开源本地 AI 电商工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑，助力电商产品视频与UGC短视频创作"
     }
   },
   "design": {
@@ -616,7 +620,8 @@
       "cortex-tms/cortex-tms",
       "jiwoochris/artex-global",
       "glebis/claude-skills",
-      "KevRojo/Dulus"
+      "KevRojo/Dulus",
+      "andrewngcanton-gif/MCP-SuperAssistant-G"
     ],
     "notes": {
       "affaan-m/ECC": "ECC 是一款专为 Claude Code 和 AI 编程开发的性能优化系统，提供技能、直觉、记忆、安全和研究优先的开发体验。",
@@ -688,7 +693,8 @@
       "cortex-tms/cortex-tms": "cortex-tms 是一款 AI 优化的项目模板，旨在最大限度地提高 AI agent 的性能。",
       "jiwoochris/artex-global": "ARTEX-Global 是一个 LLM 多代理自主渗透测试框架，提供多语种支持，专用于授权、防御和检测用途。",
       "glebis/claude-skills": "CLAude-skills 是一套 AI 工作流的增强技能集，提供更高效的 AI 编程体验",
-      "KevRojo/Dulus": "Dulus AI 是一款基于 Python 的智能助手，通过持久记忆、多 agent 圆桌会议和缓存优化推理来节省你的 AI 成本"
+      "KevRojo/Dulus": "Dulus AI 是一款基于 Python 的智能助手，通过持久记忆、多 agent 圆桌会议和缓存优化推理来节省你的 AI 成本",
+      "andrewngcanton-gif/MCP-SuperAssistant-G": "MCP-SuperAssistant-G 是一个本地编码代理工具，让你可以在本地操作项目、运行命令和自动循环工具调用，极大提高开发效率。"
     }
   },
   "short-drama": {
@@ -752,7 +758,10 @@
       "kaomei/stickman-video-director",
       "digitalsamba/agent-video-toolkit",
       "NoonJackdaw61/colourlab-ai-suite",
-      "shiz81463/vertical-drama-director-skills"
+      "shiz81463/vertical-drama-director-skills",
+      "vincentsch/explainroo",
+      "shiz81463/your-best-AIGC-end-to-end-Director",
+      "weibo-job/guagua-animation-skills"
     ],
     "notes": {
       "safishamsi/graphify": "graphify 是一个 AI 编程助手技能，能够将任何代码文件夹、SQL 架构、R 脚本、shell 脚本、文档、论文、图片或视频转换为可查询的知识图谱。",
@@ -814,7 +823,10 @@
       "kaomei/stickman-video-director": "Stickman-video-director 是一款基于 AI 的动画视频生成工具，能将脚本转化为无脸 stickman 动画视频，支持 14+ 个风格，具有语音、字幕和音效功能。",
       "digitalsamba/agent-video-toolkit": "Agent-Video-Toolkit 是一个基于开源模型的视频制作工具，允许用户使用编码器生成视频，仅需几美分的成本。",
       "NoonJackdaw61/colourlab-ai-suite": "Colourlab AI Suite 是一款专业的视频后期处理软件 包括 AI 色彩调节、电影模仿和镜头匹配功能",
-      "shiz81463/vertical-drama-director-skills": "Vertical-Drama-Director-Skills 是一款全链路工业化编导套装，帮助您将 AI 视频生成转化为可编译和可测试的生产流程"
+      "shiz81463/vertical-drama-director-skills": "Vertical-Drama-Director-Skills 是一款全链路工业化编导套装，帮助您将 AI 视频生成转化为可编译和可测试的生产流程",
+      "vincentsch/explainroo": "Explainroo 是一个开源工具，使用 AI 代理生成解说视频和产品演示，能够将脚本转换成有声 MP4 文件。",
+      "shiz81463/your-best-AIGC-end-to-end-Director": "这是 shiz81463/your-best-AIGC-end-to-end-Director，一个全链路 AI 视频生成工业化编导套装，帮助用户将 AI 视频生成转化为可编译和可测试的生产工作流程。",
+      "weibo-job/guagua-animation-skills": "9 Codex / Agent Skills 为 AI 动画提供了角色设计、视觉故事讲述、分镜、图像转视频、音效与剪辑等关键功能"
     }
   },
   "desktop-pet": {
