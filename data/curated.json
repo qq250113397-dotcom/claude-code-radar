@@ -135,7 +135,9 @@
       "Atoll92/agent-standup",
       "koala73/worldmonitor",
       "CodebuffAI/freebuff",
-      "sidharthrajaram/walle"
+      "sidharthrajaram/walle",
+      "Ebony-Vinyl/dsh-our-free-model",
+      "wrong-nebula/sculta"
     ],
     "notes": {
       "anthropics/claude-code": "Anthropic 官方出品的 AI 编程 CLI 工具，在终端直接用自然语言写代码、改 bug、读项目，是目前最强的 AI Coding 工具之一。",
@@ -272,7 +274,9 @@
       "Atoll92/agent-standup": "agent-standup 是一个实时团队会议工具，通过动态展示成员状态，让你快速了解谁在工作，谁等待谁，谁需要你的帮助，适合 Claude Code 和 AI 编程用户。",
       "koala73/worldmonitor": "koala73/worldmonitor 是一个开源实时全球智慧板块，提供 REST API 和 MCP 服务器，实时监控地缘政治、冲突、运输瓶颈、市场和国家风险，为决策提供准确的参考",
       "CodebuffAI/freebuff": "CodebuffAI/freebuff 是一款桌面终端浏览器全栈应用部署的无限免费 AI 编码代理工具，具有 Buffy 个人 AI 助手功能，已被 100 万+ 开发者使用。",
-      "sidharthrajaram/walle": "Walle 是一款用于管理 AI 编程工具的本地工具，帮助你清理 Claude Code 和 Codex 的编程代理。"
+      "sidharthrajaram/walle": "Walle 是一款用于管理 AI 编程工具的本地工具，帮助你清理 Claude Code 和 Codex 的编程代理。",
+      "Ebony-Vinyl/dsh-our-free-model": "dsh-our-free-model是一款免费的本地 AI 路由网关工具，提供170+款前沿模型，帮助你轻松管理多账号、选择模型并在设备上部署。",
+      "wrong-nebula/sculta": "sculta 是一个纯 Rust 的 3D 模型引擎，旨在为 AI agent 提供高效的 3D 模型处理能力"
     }
   },
   "ecommerce": {
@@ -426,7 +430,9 @@
       "bergside/awesome-design-skills",
       "cutetailbud/ff-ruyijs",
       "vercel-labs/ui",
-      "EricJujianZou/rederive"
+      "EricJujianZou/rederive",
+      "haidrrrry/claude-remotion-skill",
+      "southleft/ds-contracts"
     ],
     "notes": {
       "onlook-dev/onlook": "onlook 是一款开源的 AI 设计工具，帮助设计师通过可视化方式快速构建、样式和编辑 React 应用。",
@@ -474,7 +480,9 @@
       "bergside/awesome-design-skills": "awesome-design-skills 是一份包含 67 个设计技能文件的清单，适用于 Claude Design、Google Stitch、Codex 和其他 AI 工具，帮助你提高设计效率和创造力。",
       "cutetailbud/ff-ruyijs": "FF-RuyiJS是一款轻量级无头浏览器，专为AI agents（如Codex或Claude Code）提供浏览器自动化功能，能够突破各种web保护系统和登录流程，适用于逆向工程场景。",
       "vercel-labs/ui": "Vercel Labs UI 是一款为代理开发下一代用户界面的行为库",
-      "EricJujianZou/rederive": "EricJujianZou/rederive 是一款开源的 Claude Code 能力，帮助你解释 AI 生成的代码，让你在面试或工作中更自信地回答代码问题。"
+      "EricJujianZou/rederive": "EricJujianZou/rederive 是一款开源的 Claude Code 能力，帮助你解释 AI 生成的代码，让你在面试或工作中更自信地回答代码问题。",
+      "haidrrrry/claude-remotion-skill": "Claude-Remotion-Skill 是一个开源的 AI agent 能力，帮助用户使用 Claude Code、Claude Desktop 和 Claude AI 快速创建和编辑专业级视频内容。",
+      "southleft/ds-contracts": "southleft/ds-contracts 是一个用于同步 React 组件和 Figma 设计的 JSON 文件工具，保证输入一致输出一致。"
     }
   },
   "education": {
@@ -515,7 +523,9 @@
       "zengxiong111/Foundation_of_Embodied_AI",
       "Thiago-code-lab/aws-certified-ai-practitioner-brasil",
       "Johnson-Durui/Companion-Space",
-      "zjmdong/studypal"
+      "zjmdong/studypal",
+      "molly554/whiteboard-ai-tutor",
+      "lynote-ai/ai-study-agent"
     ],
     "notes": {
       "microsoft/ai-edu": "microsoft/ai-edu 是一套为中国学生、教师和IT专业人士提供的人工智能教育资源，帮助他们掌握人工智能领域的核心知识和技能。",
@@ -554,7 +564,9 @@
       "zengxiong111/Foundation_of_Embodied_AI": "Foundation of Embodied AI 是一套机器人动力学和学习的教学材料，提供中文和英文教程，帮助用户掌握关键技能和技术。",
       "Thiago-code-lab/aws-certified-ai-practitioner-brasil": "AWS AI Practitioner 是一套免费的学习资源，提供生成性 AI、机器学习、Amazon Bedrock、SageMaker 等知识，帮助全球 AI 社区掌握可靠的 AI 实践。",
       "Johnson-Durui/Companion-Space": "Companion-Space 是一个本地首先的 1v1 二次元 AI 导师，仅需一个 API key 或本机订阅即可使用，帮助用户提高学习效率。",
-      "zjmdong/studypal": "StudyPal 是一个无感多模态 AI 学习伙伴，可以通过电脑视觉识别纸面步骤并提供提示，帮助学习者更轻松地掌握知识。"
+      "zjmdong/studypal": "StudyPal 是一个无感多模态 AI 学习伙伴，可以通过电脑视觉识别纸面步骤并提供提示，帮助学习者更轻松地掌握知识。",
+      "molly554/whiteboard-ai-tutor": "白板 AI 教师是一种开源工具，允许 AI 在白板上绘图并解释，同时学生可以中断它的过程，实现更有效的学习体验",
+      "lynote-ai/ai-study-agent": "Lynote AI Study Agent 是一个开源的 AI 教育助手技能，使用表驱动权限，19 个模型对学生的请求做出反应。"
     }
   },
   "ai-agent": {
@@ -630,7 +642,9 @@
       "glebis/claude-skills",
       "KevRojo/Dulus",
       "andrewngcanton-gif/MCP-SuperAssistant-G",
-      "EL4CTEO/fast-anything"
+      "EL4CTEO/fast-anything",
+      "Ebony-Vinyl/dsh-our-free-model",
+      "future-agi/omega"
     ],
     "notes": {
       "affaan-m/ECC": "ECC 是一款专为 Claude Code 和 AI 编程开发的性能优化系统，提供技能、直觉、记忆、安全和研究优先的开发体验。",
@@ -704,7 +718,9 @@
       "glebis/claude-skills": "CLAude-skills 是一套 AI 工作流的增强技能集，提供更高效的 AI 编程体验",
       "KevRojo/Dulus": "Dulus AI 是一款基于 Python 的智能助手，通过持久记忆、多 agent 圆桌会议和缓存优化推理来节省你的 AI 成本",
       "andrewngcanton-gif/MCP-SuperAssistant-G": "MCP-SuperAssistant-G 是一个本地编码代理工具，让你可以在本地操作项目、运行命令和自动循环工具调用，极大提高开发效率。",
-      "EL4CTEO/fast-anything": "EL4CTEO/fast-anything 是一个用于优化 AI 编程体验的工具，它通过分析、测试和评估来帮助用户快速找到编程瓶颈并实现显著的性能提升。"
+      "EL4CTEO/fast-anything": "EL4CTEO/fast-anything 是一个用于优化 AI 编程体验的工具，它通过分析、测试和评估来帮助用户快速找到编程瓶颈并实现显著的性能提升。",
+      "Ebony-Vinyl/dsh-our-free-model": "dsh-our-free-model 是一个桌面应用，提供了多个前沿 AI 模型的免费使用，包括 kimi k3.1pro 等，帮助用户在本地设备上部署和管理 AI 应用。",
+      "future-agi/omega": "Omega 是一款下一代开源框架，用于构建长期运作的自我改进的自动化 AI agent 和 agent 团队"
     }
   },
   "short-drama": {
@@ -775,7 +791,10 @@
       "doorlessai/stickman-video-director",
       "anymouschina/TapCanvas",
       "tavaresmeubro-sketch/ai-comic-builder",
-      "shihaanhussain/odysseus"
+      "shihaanhussain/odysseus",
+      "OpenMontageInc/OpenMontage",
+      "TypeTale/TypeTale",
+      "tianlaiyinge/cinematic-video-master"
     ],
     "notes": {
       "safishamsi/graphify": "graphify 是一个 AI 编程助手技能，能够将任何代码文件夹、SQL 架构、R 脚本、shell 脚本、文档、论文、图片或视频转换为可查询的知识图谱。",
@@ -844,7 +863,10 @@
       "doorlessai/stickman-video-director": "Stickman-video-director 是一款 AI 动画生成工具，利用 Claude Code 等技术将脚本转化为无脸 stickman 动画视频，提供 20+ 样式和多媒体效果，面向 YouTube、Shorts 和 TikTok 等平台。",
       "anymouschina/TapCanvas": "TapCanvas 是一个面向 AI 影视、漫剧与商业短片的 Agent 原生无限画布，提供一键式从创作到生产的全流程解决方案",
       "tavaresmeubro-sketch/ai-comic-builder": "AI Comic Builder是一款使用 AI 动画生成工具，从脚本中动态生成字幕视频的工具。",
-      "shihaanhussain/odysseus": "Odysseus 是一个包含 5001 种动画和图像样式的 AI 提示库，提供自由的图库和 Claude 能力，帮助你快速创作和设计。"
+      "shihaanhussain/odysseus": "Odysseus 是一个包含 5001 种动画和图像样式的 AI 提示库，提供自由的图库和 Claude 能力，帮助你快速创作和设计。",
+      "OpenMontageInc/OpenMontage": "OpenMontage 是一款开源视频生产系统，使用自然语言指令可以快速创建和编辑视频，从剧本和动画到配音、剪辑和最终渲染。",
+      "TypeTale/TypeTale": "TypeTale 是一款完全免费的 AI 视频创作软件，它让你能够快速制作 AI 漫剧、短剧、电影和小说推文。",
+      "tianlaiyinge/cinematic-video-master": "Cinematic-video-master 是一款电影级 AI 视频创作工具，提供超现实级人物肖像、电影级风景和专业摄影故事技巧"
     }
   },
   "desktop-pet": {
